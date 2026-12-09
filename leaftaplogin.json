@@ -1,0 +1,75 @@
+{
+  "cookies": [
+    {
+      "name": "CLID",
+      "value": "4a21013e91c944d7bf1b2d5faf83b93d.20261209.20271209",
+      "domain": "www.clarity.ms",
+      "path": "/",
+      "expires": 1828320497.451,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "JSESSIONID",
+      "value": "BAE164BA496E9A561E872F65C5C12886.jvm1",
+      "domain": "leaftaps.com",
+      "path": "/opentaps",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "None"
+    },
+    {
+      "name": "OFBiz.Visitor",
+      "value": "2069866",
+      "domain": "leaftaps.com",
+      "path": "/",
+      "expires": 1828320497.014,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "None"
+    },
+    {
+      "name": "_ga_BFM17W6LPR",
+      "value": "GS2.1.s1796784497$o1$g0$t1796784497$j60$l0$h0",
+      "domain": ".leaftaps.com",
+      "path": "/",
+      "expires": 1831344497.48,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "None"
+    },
+    {
+      "name": "_ga_XC5DRQT2CH",
+      "value": "GS2.1.s1796784497$o1$g0$t1796784497$j60$l0$h0",
+      "domain": ".leaftaps.com",
+      "path": "/",
+      "expires": 1831344497.521,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "None"
+    },
+    {
+      "name": "_ga",
+      "value": "GA1.1.1328828572.1796784497",
+      "domain": ".leaftaps.com",
+      "path": "/",
+      "expires": 1831344497.522,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "None"
+    },
+    {
+      "name": "_clck",
+      "value": "14dd5nx%5E2%5Egbu%5E0%5E2534",
+      "domain": ".leaftaps.com",
+      "path": "/",
+      "expires": 1828320497,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "None"
+    }
+  ],
+  "origins": []
+}
